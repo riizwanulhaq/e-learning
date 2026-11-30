@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block content %}<h1>Quizzes</h1>{% for q in quizzes %}<p><a href="/quizzes/{{q.id}}/take/">{{q.title}}</a></p>{% endfor %}{% endblock %}

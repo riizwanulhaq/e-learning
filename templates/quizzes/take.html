@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block content %}<h1>{{quiz.title}}</h1><form method="post">{% csrf_token %}{% for q in questions %}<fieldset><legend>{{q.text}}</legend>{% for ch in q.choices.all %}<label><input type="radio" name="q_{{q.id}}" value="{{ch.id}}">{{ch.text}}</label>{% endfor %}</fieldset>{% endfor %}<button>Submit</button></form>{% endblock %}

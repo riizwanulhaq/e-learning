@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block content %}<h1>Dashboard</h1><p>Courses: {{summary.courses_enrolled}} | Quiz average: {{summary.average_quiz_score}} | Mastery: {{summary.mean_mastery}}</p><h2>Study plan</h2>{% for item in plan %}<p>{{item.lesson}} - {{item.course}}</p>{% endfor %}<h2>Risk</h2><p>{{risk.risk_score}} - {{risk.reason}}</p>{% endblock %}

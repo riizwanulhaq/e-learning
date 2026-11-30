@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block content %}<h1>Courses</h1>{% for c in courses %}<article><h2><a href="/courses/{{c.slug}}/">{{c.title}}</a></h2><p>{{c.level}} - {{c.category.name}}</p></article>{% endfor %}{% endblock %}

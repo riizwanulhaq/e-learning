@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block content %}<h1>Adaptive E-Learning Platform</h1><p>Online courses, assignments and quizzes with performance tracking.</p>{% for c in courses %}<article><h2>{{c.title}}</h2><p>{{c.description}}</p></article>{% endfor %}{% endblock %}

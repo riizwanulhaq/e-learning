@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block content %}<h1>{{assignment.title}}</h1><p>{{assignment.instructions}}</p><form method="post">{% csrf_token %}<textarea name="content"></textarea><button>Submit</button></form>{% endblock %}

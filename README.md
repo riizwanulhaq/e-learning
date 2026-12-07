@@ -1,6 +1,6 @@
 # Adaptive E-Learning Platform
 
-A Django platform for online courses, assignments and quizzes, with adaptive learning and student performance tracking.
+AI based learning platform for online courses, assignments and quizzes, with adaptive learning and student performance tracking.
 
 ## How it works
 
